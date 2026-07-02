@@ -1,0 +1,63 @@
+:root {
+  color: #263238;
+  background: #fff7ef;
+  font-family: Inter, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  line-height: 1.5;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input, textarea { font: inherit; }
+button { cursor: pointer; border: 0; }
+
+.shell { width: min(1180px, calc(100% - 32px)); margin: 0 auto; padding: 32px 0 56px; }
+.hero { display: flex; justify-content: space-between; gap: 24px; align-items: center; padding: 32px; border-radius: 32px; background: linear-gradient(135deg, #ffe4d2, #fff); box-shadow: 0 20px 60px rgba(193, 118, 78, 0.16); }
+.hero h1 { margin: 4px 0 8px; font-size: clamp(2.4rem, 7vw, 4.8rem); line-height: 1; color: #8b4b2f; }
+.hero p { margin: 0; max-width: 680px; font-size: 1.05rem; }
+.eyebrow, .section-heading p { color: #c36f45; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.status-pill { white-space: nowrap; border-radius: 999px; background: #8b4b2f; color: #fff; padding: 12px 18px; font-weight: 800; }
+
+.panel, .module-card { border: 1px solid rgba(139, 75, 47, .14); background: rgba(255, 255, 255, .86); box-shadow: 0 12px 36px rgba(139, 75, 47, .1); }
+.panel { border-radius: 24px; padding: 24px; }
+.section-heading p, .section-heading h2 { margin: 0; }
+.section-heading h2 { color: #4b2f24; font-size: 1.55rem; }
+.quick-start { margin: 22px 0; }
+.quick-start ol { margin-bottom: 0; padding-left: 24px; }
+code { background: #fff0e5; color: #8b4b2f; border-radius: 8px; padding: 2px 7px; font-weight: 700; }
+
+.module-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 22px 0; }
+.module-card { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; text-align: left; border-radius: 20px; padding: 18px; color: inherit; }
+.module-card.active { outline: 3px solid #f6a66f; background: #fff3ea; }
+.module-icon { font-size: 2rem; }
+.module-card small { display: block; color: #6d5a51; margin-top: 3px; }
+.module-card em { background: #f7d8c5; color: #8b4b2f; border-radius: 999px; min-width: 34px; padding: 5px 9px; text-align: center; font-style: normal; font-weight: 900; }
+
+.workspace { display: grid; grid-template-columns: 410px 1fr; gap: 22px; align-items: start; }
+.form-panel { position: sticky; top: 16px; }
+label { display: block; margin: 18px 0 8px; font-weight: 900; color: #4b2f24; }
+input, textarea { width: 100%; border: 1px solid #e6c6b4; border-radius: 16px; padding: 13px 14px; background: #fffdfb; color: #263238; outline: none; }
+input:focus, textarea:focus { border-color: #e28b56; box-shadow: 0 0 0 4px rgba(226, 139, 86, .18); }
+.form-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+.primary, .ghost, .danger { border-radius: 14px; padding: 11px 16px; font-weight: 900; }
+.primary { background: #8b4b2f; color: #fff; }
+.ghost { background: #fff0e5; color: #8b4b2f; }
+.danger { background: #ffe4e4; color: #b42318; }
+
+.item-list { display: grid; gap: 16px; }
+.item-card { display: grid; gap: 18px; }
+.item-card h3 { margin: 0 0 8px; color: #4b2f24; }
+.item-card p { margin: 0; color: #4d4039; }
+.item-card footer { display: flex; justify-content: space-between; gap: 12px; align-items: center; border-top: 1px solid #f2d9c9; padding-top: 14px; }
+.item-card footer div { display: flex; gap: 8px; }
+.empty-state { min-height: 300px; display: grid; place-items: center; text-align: center; color: #6d5a51; }
+.empty-state div { font-size: 3rem; }
+
+.integrations { margin-top: 22px; }
+.integration-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+.integration-card { border-radius: 18px; background: #fff8f2; padding: 16px; border: 1px dashed #dfad8d; }
+.integration-card strong, .integration-card span { display: block; }
+.integration-card span { color: #8b4b2f; font-weight: 800; margin: 4px 0; }
+.integration-card p { margin: 0; color: #6d5a51; font-size: .93rem; }
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: #263238; color: white; padding: 12px 18px; border-radius: 999px; box-shadow: 0 14px 30px rgba(0,0,0,.18); z-index: 10; }
+
+@media (max-width: 920px) { .hero, .item-card footer { align-items: flex-start; flex-direction: column; } .module-grid, .workspace, .integration-grid { grid-template-columns: 1fr; } .form-panel { position: static; } }

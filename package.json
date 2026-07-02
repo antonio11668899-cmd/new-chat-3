@@ -1,0 +1,12 @@
+{
+  "name": "xiaorou-console-mvp",
+  "version": "1.0.0",
+  "description": "小柔中控台 v1.0 MVP：localStorage CRUD for memory, todos, tools, and SOPs.",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 5173",
+    "dev": "python3 -m http.server 5173",
+    "build": "rm -rf dist && mkdir -p dist/src && cp index.html dist/ && cp src/main.js src/styles.css dist/src/",
+    "preview": "python3 -m http.server 4173 -d dist"
+  }
+}

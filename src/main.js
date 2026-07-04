@@ -1,4 +1,3 @@
-import './styles.css';
 
 const STORAGE_KEY = 'xiaorou-console-v1';
 
